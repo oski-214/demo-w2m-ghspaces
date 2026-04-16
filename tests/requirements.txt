@@ -1,0 +1,7 @@
+# Python testing dependencies for SSIS Migration project
+pytest>=7.4.0
+pytest-cov>=4.1.0
+pytest-xdist>=3.3.1
+pyodbc>=4.0.39
+sqlalchemy>=2.0.0
+pandas>=2.0.0
